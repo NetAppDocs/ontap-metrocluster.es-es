@@ -326,7 +326,7 @@ Primero debe encender los interruptores. Es posible que se hayan encendido duran
 
 . Encienda las controladoras de almacenamiento y espere hasta que vea el `LOADER` prompt. Las controladoras no deben arrancarse por completo.
 +
-Si el inicio automático está activado, pulse `Ctrl+C` para detener el arranque automático de las controladoras.
+Si se inicia el arranque automático, pulsa `Ctrl+C` para impedir que los controladores se inicien automáticamente.
 
 +
 

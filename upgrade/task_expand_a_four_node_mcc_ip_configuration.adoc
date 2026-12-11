@@ -27,7 +27,7 @@ Usa la siguiente tabla para comprobar si tu combinación se ve afectada. Si tu p
 [CAUTION]
 ====
 * Añadir un modelo de plataforma más antiguo que use *puertos compartidos de MetroCluster/HA* a un MetroCluster que contenga un modelo de plataforma más reciente que use *puertos compartidos de clúster/HA* es un caso poco habitual y la mayoría de las combinaciones no se ven afectadas.
-* La tabla muestra todos los modelos de plataforma que usan *puertos compartidos de MetroCluster/HA* y *puertos compartidos de clúster/HA*. No todas las combinaciones son compatibles con este procedimiento. Consulta la <<expand-ip-supported-platforms,combinaciones de plataformas compatibles>> para verificar si tu combinación de expansión es compatible.
+* La tabla muestra todos los modelos de plataformas AFF y FAS que utilizan *puertos compartidos de MetroCluster/HA* y *puertos compartidos de clúster/HA*. Este procedimiento no admite todas las combinaciones. Consulta <<expand-ip-supported-platforms,combinaciones de plataformas compatibles>> para verificar si tu combinación de expansión es compatible.
 
 
 ====
@@ -59,18 +59,18 @@ Un sistema FAS que utiliza *puertos de alta disponibilidad/clúster compartidos*
  a| 
 Un sistema AFF que utiliza *puertos MetroCluster/HA compartidos*:
 
-* AFF A150, ASA A150
+* AFF A150
 * AFF A220
-* AFF C250, ASA C250
-* AFF A250, ASA A250
+* AFF C250
+* AFF A250
 * AFF A300
 * AFF A320
-* AFF C400, ASA C400
-* AFF A400, ASA A400
+* AFF C400
+* AFF A400
 * A700 de AFF
-* AFF C800, ASA C800
-* AFF A800, ASA A800
-* AFF A900, ASA A900
+* AFF C800
+* A800 de AFF
+* AFF A900
 
  a| 
 Un sistema FAS que utiliza *puertos MetroCluster/HA compartidos*:
